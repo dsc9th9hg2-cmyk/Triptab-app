@@ -80,7 +80,7 @@ export default function Home() {
                   className="min-h-14 rounded-full border border-ink/10 bg-white px-5 text-base font-medium outline-none transition placeholder:text-ink/40 focus:border-reef focus:ring-4 focus:ring-reef/15"
                 />
                 <button
-                  type="button"
+                  type="submit"
                   className="min-h-14 rounded-full bg-ink px-7 text-base font-black text-white transition hover:bg-reef focus:outline-none focus:ring-4 focus:ring-reef/25"
                 >
                   Join waitlist
