@@ -68,7 +68,7 @@ export default function Home() {
               id="waitlist"
               className="mt-10 max-w-2xl rounded-[2rem] border border-white/80 bg-white/82 p-3 shadow-soft backdrop-blur"
             >
-              <form className="grid gap-3 sm:grid-cols-[1fr_auto]" aria-label="TripTab waitlist">
+              <form action="https://tally.so/r/2EDkYL" className="grid gap-3 sm:grid-cols-[1fr_auto]" aria-label="TripTab waitlist">
                 <label className="sr-only" htmlFor="email">
                   Email address
                 </label>
